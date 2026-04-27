@@ -1,0 +1,6 @@
+com\example\barberia\entity\AppointmentStatus.class
+com\example\barberia\controller\AppointmentController.class
+com\example\barberia\entity\Appointment.class
+com\example\barberia\service\AppointmentService.class
+com\example\barberia\repository\AppointmentRepository.class
+com\example\barberia\BarberiaApplication.class
